@@ -153,6 +153,18 @@ main h2 {
     object-position: center;
 }
 
+/* The two featured sketches: upright pictures, so the frame is taller than the Web cards */
+.featured .work img {
+    aspect-ratio: 16 / 12;
+    object-fit: contain;
+    padding: 16px;
+    background: #ffffff;
+}
+
+.grid.featured {
+    margin-bottom: 48px;
+}
+
 .work img.chart {
     object-fit: contain;
     padding: 24px;
