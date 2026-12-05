@@ -196,7 +196,26 @@ main h2 {
     font-variant-numeric: tabular-nums;
 }
 
-.work h3 a:hover {
+/* Small GitHub mark after the title, links to the code */
+.work h3 .repo {
+    display: inline-block;
+    margin-left: 8px;
+    vertical-align: -1px;
+    line-height: 0;
+}
+
+.work h3 .repo svg {
+    width: 15px;
+    height: 15px;
+    fill: #b5b5b5;
+    transition: fill 0.2s;
+}
+
+.work h3 .repo:hover svg {
+    fill: #111111;
+}
+
+.work h3 a:not(.repo):hover {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
