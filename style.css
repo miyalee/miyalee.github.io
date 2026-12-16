@@ -130,6 +130,37 @@ main h2 {
     grid-template-columns: repeat(3, 1fr);
 }
 
+/* One featured web project, with the current product beside its description. */
+.web-projects {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.work--lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 28px;
+}
+
+.work.work--lead img {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.work--lead .head {
+    flex-wrap: wrap;
+    margin-top: 0;
+}
+
+.work--lead p {
+    margin-top: 12px;
+}
+
+.work--lead .meta {
+    line-height: 1.6;
+}
+
 /* Room above a work when the sidebar scrolls to it */
 .work {
     scroll-margin-top: 32px;
@@ -262,6 +293,11 @@ main h2 {
     main {
         margin-left: 0;
         padding: 48px 20px 80px;
+    }
+
+    .work--lead {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
     }
 
     .grid.two,
